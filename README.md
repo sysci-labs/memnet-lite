@@ -2,7 +2,7 @@
 
 Solo-user **local memory graph** for Cursor. This repository is the public SSOT for the **plugin face**: MCP client wiring, rules, skills, one serve command. The **host** is PyPI [`memnet-llm[mcp]`](https://pypi.org/project/memnet-llm/) 0.19.x (`memnet-mcp`). This is not tip MemNet and not SysMLEdge.
 
-**Operator:** InkMirage. **Plugin:** `memnet-lite` **v0.1.5**. **Licence:** MIT.
+**Operator:** SysteMirage. **Plugin:** `memnet-lite` **v0.1.5**. **Licence:** MIT.
 
 **SSOT split:** the MemNet Lite **session** (pinned graph) is source of truth for **system design** (requirements, structures, behaviours, decisions). **Git / the repo tree** is source of truth for **files**. Code and PRs trail the graph (`mutate` / `pin_map` first). Rule: `rules/memnet-lite-ssot.mdc`. **tip ≠ face**; not SysMLEdge.
 

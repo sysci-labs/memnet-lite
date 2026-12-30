@@ -7,10 +7,10 @@
   },
   "description": "Solo-user local memory graph via MemNet MCP. Cursor plugin face over a local memnet-llm host. Not tip MemNet, not SysMLEdge.",
   "author": {
-    "name": "InkMirage",
+    "name": "SysteMirage",
     "email": "support@inkmirage.xyz"
   },
-  "homepage": "https://github.com/chouswei/memnet-lite",
+  "homepage": "https://github.com/sysci-labs/memnet-lite",
   "repository": "https://github.com/chouswei/memnet-lite",
   "license": "MIT",
   "logo": "assets/logo.svg",
